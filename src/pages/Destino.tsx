@@ -2,11 +2,11 @@ import uyuni from '../assets/uyuni.jpg';
 import { Link } from "react-router-dom";
 import { useEffect } from "react";
 
-// Dentro de tu componente Destino:
-useEffect(() => {
-  document.title = "Destino Destacado: Salar de Uyuni | TravelBol";
-}, []);
 function Destino() {
+  // Dentro de tu componente Destino:
+  useEffect(() => {
+    document.title = "Destino Destacado: Salar de Uyuni | TravelBol";
+  }, []);
   return (
     <div>
 

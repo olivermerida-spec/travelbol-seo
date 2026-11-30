@@ -1,7 +1,10 @@
 import { Link } from "react-router-dom";
 import travel from '../assets/travel.jpg';
-
+import { useEffect } from "react";
 function Home() {
+  useEffect(() => {
+    document.title = "Destino Destacado: Salar de Uyuni | TravelBol";
+  }, []);
   return (
     <div>
 

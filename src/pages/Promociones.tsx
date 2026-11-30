@@ -1,7 +1,10 @@
 import promocion from '../assets/promocion.jpg';
 import { Link } from "react-router-dom";
-
+import { useEffect } from "react";
 function Promociones() {
+  useEffect(() => {
+    document.title = "Destino Destacado: Salar de Uyuni | TravelBol";
+  }, []);
   return (
     <div>
 
